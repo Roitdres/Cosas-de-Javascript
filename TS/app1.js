@@ -15,7 +15,7 @@ const obtenerDato = (dato) => {
 };
 obtenerDato({ id: 1, curso: "TypeScript" })
     .then(res => console.log("Promise Genérica:", res.dato.curso));
-// 3. EVENT LISTENER TIPADO: se especifica qué tipo de elemento HTML es
+
 const botonTs = document.getElementById("btn");
 botonTs.addEventListener("click", (e) => {
     console.log(`Clic en coordenada X: ${e.clientX}`);
