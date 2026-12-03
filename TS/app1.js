@@ -15,7 +15,6 @@ const obtenerDato = (dato) => {
 };
 obtenerDato({ id: 1, curso: "TypeScript" })
     .then(res => console.log("Promise Genérica:", res.dato.curso));
-
 const botonTs = document.getElementById("btn");
 botonTs.addEventListener("click", (e) => {
     console.log(`Clic en coordenada X: ${e.clientX}`);

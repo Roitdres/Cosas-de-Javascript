@@ -19,7 +19,7 @@ const verificarNumero = numero => {
             } else {
                 reject(`Error: ${numero} no es mayor a 5`);
             }
-        }, 1000);
+        }, 10000);
     });
 };
 

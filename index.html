@@ -12,5 +12,18 @@
     <script src="2-arrays.js"></script>
     <script src="3-asincronia.js"></script>
     <script src="4-listeners.js"></script>
+
+    <button id = "btn2">Click me</button>
+
+<script>
+//const button = document.querySelector("button");
+const button = document.getElementById("btn2");
+
+function action() {
+  alert("Hello!");
+};
+
+button.addEventListener("click", action);
+</script>
 </body>
 </html>

@@ -13,3 +13,21 @@ console.log("filter (pares):", pares);
 // reduce acumula los valores en un único resultado
 const sumaTotal = numeros.reduce((acumulador, actual) => acumulador + actual, 0);
 console.log("reduce (suma total):", sumaTotal);
+
+const user = {
+  name: "Manz",
+  role: "streamer",
+  life: 99
+}
+
+const { name, role, life } = user;
+
+console.log(name);
+console.log(role, life);
+console.log (user(1));
+
+const fullUser = {
+  ...user,
+  power: 25,
+  life: 50
+}
