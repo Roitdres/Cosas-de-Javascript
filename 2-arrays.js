@@ -7,7 +7,6 @@ console.log("Original:", numeros);
 const dobles = numeros.map(n => n * 2);
 console.log("map (dobles):", dobles);
 
-// filter filtra según una condición
 const pares = numeros.filter(n => n % 2 === 0);
 console.log("filter (pares):", pares);
 

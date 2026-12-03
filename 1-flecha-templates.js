@@ -1,15 +1,15 @@
 console.log("--- 1. FLECHA, TEMPLATES, REST Y SPREAD ---");
 
-
+//funcion flecha impplicita 
 const sumar = (a, b) => a + b;
-
+//funcion flecha explcita 
 const saludar = nombre => {
     return `Hola ${nombre}, el resultado de 4 + 6 es ${sumar(4, 6)}`;
 };
 
 console.log(saludar("Andrés"));
 
-// Parametro REST  el ... agrupa varios argumentos en un solo array
+//  Parámetro REST sirve para unir diferentes elementos y hacer un array 
 const mostrarInvitados = (anfitrion, ...invitados) => {
     console.log(`Anfitrión: ${anfitrion}`);
     console.log("Lista de invitados (array):", invitados);
@@ -17,7 +17,7 @@ const mostrarInvitados = (anfitrion, ...invitados) => {
 
 mostrarInvitados("Carlos", "Ana", "Luis", "María");
 
-// Parametro SPREAD el ... expande elementos de un array u objeto
+// Parametos SPREAD sirve para unir array o un valor y un array 
 const primeros = [1, 2, 3];
 const segundos = [4, 5, 6];
 
