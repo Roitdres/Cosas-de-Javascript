@@ -1,0 +1,62 @@
+
+# Ronda 1
+Arquitectura EDA - https://www.youtube.com/watch?v=GdelFsukQwE https://www.youtube.com/watch?v=BT1hQOAtAoc&t
+Arquitectura Cliente-Servidor - https://www.youtube.com/watch?v=QnDW6JlnEcM
+Patrones de Arquitectura vs Patrones de Diseño - https://www.youtube.com/watch?v=8HvzNnh4oeA
+Diseño de APIs REST (Material complementario) - https://drive.google.com/file/d/1KuPwP_MmTY7HWXWphzX3RNfjpYGzs5UB/view?usp=sharing
+HTPP 1 - 2 - 3 (Similitudes y diferencias - Subtítulos) - https://www.youtube.com/watch?v=a-sBfyiXysI
+Protocolo HTTP y Web - https://www.youtube.com/watch?v=UL6FU1V8nJQ
+Fundamentos de HTTP (Subtítulos) - https://www.youtube.com/watch?v=eesqK59rhGA
+Estilos arquitectónicos para APIs web - https://youtu.be/vjKxkNyTfoU
+## Ronda 2
+OAuth - https://www.youtube.com/watch?v=JGJFHqcdOwk
+SSL - 2 - https://www.digicert.com/es/what-is-ssl-tls-and-https
+SSL - https://www.cloudflare.com/es-es/learning/ssl/what-is-ssl/
+Almacenamiento del estado - https://www.youtube.com/watch?v=NbVVZ_015m0
+Cookies Vs Sesiones - https://www.youtube.com/watch?v=hMI9qdWURzI
+JWT Vs Sesiones - 2 - https://www.youtube.com/watch?v=fyTxwIa-1U0
+JWT Vs Sesiones - https://www.youtube.com/watch?v=bywKD040J_o
+Sesiones y JWT - https://www.youtube.com/watch?v=k3pbXdwlodw
+JWT - https://openwebinars.net/blog/que-es-json-web-token-y-como-funciona/
+Mecanismos de autenticación - https://redtrust.com/mecanismos-autenticacion/ https://auth0.com/es/intro-to-iam/authentication-vs-authorization
+## Ronda 3
+Estrategias de despliegue - https://www.youtube.com/watch?v=AWVTKBUnoIg&t=13s&pp=ygUVZGVwbG95bWVudCBzdHJhdGVnaWVz
+Contenedores Vs Máquinas virtuales - https://www.youtube.com/watch?v=mzo2OjcSxag
+Cloud native - https://www.youtube.com/watch?v=fp9_ubiKqFU
+Aplicación Cloud Native - https://www.youtube.com/watch?v=rilqKp6hHU4
+Kubernetes y OpenShift - https://www.youtube.com/watch?v=cTPFwXsM2po
+Docker y Kubernetes - https://www.youtube.com/watch?v=gjRoNFopFig
+Modelos de Servicio Cloud - https://www.youtube.com/watch?v=VR8aXePkQ5M
+Servidores cloud vs Hosting dedicado - https://www.youtube.com/watch?v=Lju2-YcsdO0&t=679s&pp=ygULTlVCRSBQTEFUWkk%3D
+CI/CD - https://www.youtube.com/watch?v=6eRkCnFhHRg
+
+
+## EcmaScript
+  [Programación básica] Const, let y var - https://www.youtube.com/watch?v=bvkY9ey83yY
+  [Programación básica] Scope - https://www.youtube.com/watch?v=s-7C09ymzK8&list=PLfWyZ8S-XzecAttp3QU-gBBXvMqEZTQXB
+  [Programación básica] Estructuras de control - https://www.youtube.com/watch?v=AY3hcugDukg
+  [Programación básica] Arreglos y objetos - https://www.youtube.com/watch?v=5DaZXXbHI_U
+  [Programación básica] Valor vs Referencia - https://www.youtube.com/watch?v=AvkyOrWkuQc&list=PLfWyZ8S-XzecAttp3QU-gBBXvMqEZTQXB
+  [Programación básica] Tipos de funciones - https://www.youtube.com/watch?v=HVEkbCZAuqA
+  [Destructuración] Destructuración de Arreglos - https://www.youtube.com/watch?v=eOHcvhO-tuw&list=PLhSj3UTs2_yX_ct0OfHrmMwKL8wpz-N2j
+  [Destructuración] Destructurar Objetos - https://www.youtube.com/watch?v=P_7429GG_9E&list=PLhSj3UTs2_yX_ct0OfHrmMwKL8wpz-N2j
+  [Destructuración] Parametros Rest y Spread - https://www.youtube.com/watch?v=xoLsbVGJIyE&list=PLhSj3UTs2_yX_ct0OfHrmMwKL8wpz-N2j
+  [Template literals, arrow functions, ciclos y programación funcional] Template literals, arrow functions, ciclos - https://www.youtube.com/watch?v=5Y5sh0nT7Zw
+  [Template literals, arrow functions, ciclos y programación funcional] Map, Filter y Reduce - https://www.youtube.com/watch?v=tP8JiVUiyDo
+  [Promesas] Callback - https://www.youtube.com/watch?v=kjCH7vvISsE
+  [Promesas] Promesas de Javascript en 90 segundos - https://www.youtube.com/watch?v=Q4gdU7xnius
+  [Promesas] Callbacks vs Promises - https://www.youtube.com/watch?v=frm0CHyeSbE
+  [Promesas] Asincronismo - https://www.youtube.com/watch?v=bWvnWhVCHAc
+  [Promesas] Promesas con ejemplos - https://www.youtube.com/watch?v=KD2AjDAwhJs
+  [Modulos] Import y Export en Javascript (ES Modules) - https://www.youtube.com/watch?v=0t-Le4kdaMg
+## APIs Web
+Documentación oficial: APIs del navegador - https://developer.mozilla.org/en-US/docs/Web/API
+DOM de JS - https://www.youtube.com/watch?v=z1a0eHWn5ds
+El navegador en JavaScript - https://www.youtube.com/watch?v=AT5PkZ_MMic
+Otras APIs del navegador - https://www.youtube.com/watch?v=eMtR5R5DJ9U
+Fetch y consumo de APIs REST - https://www.youtube.com/watch?v=FJ-w0tf3d_w
+Delegación de eventos - https://www.youtube.com/watch?v=GUTt0qKUDyU
+Eventos - https://www.youtube.com/watch?v=03eid8Lc8V8&t=1193s
+## TypeScript
+Typescript Generics - https://www.youtube.com/watch?v=LeQ8nu-AtVg
+Aprende TYPESCRIPT en 15 minutos - https://www.youtube.com/watch?v=9bmd15UgWtM
