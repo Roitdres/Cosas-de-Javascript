@@ -1,0 +1,3 @@
+el include en javascript revisa si en un array o cadenas de  texto aparece alguna ves un elemento en especifio 
+Ej: const roles = ["admin", "editor", "viewer"];
+roles.includes("editor"); // true
