@@ -1,3 +1,32 @@
-el include en javascript revisa si en un array o cadenas de  texto aparece alguna ves un elemento en especifio 
+-------el include en javascript revisa si en un array o cadenas de  texto aparece alguna ves un elemento en especifio 
 Ej: const roles = ["admin", "editor", "viewer"];
 roles.includes("editor"); // true
+----- El AWAIT Y ASINC  sirven para 
+--------- el map es un metodo (clave,valor)
+ const usuario = { nombre: "Ana" };
+const roles = new Map();
+
+roles.set(usuario, "admin");
+console.log(roles.get(usuario)); // "admin"
+console.log(roles.size); // 1
+
+-------el set es un metodo (clave,valor)quita duplicados en un array const numeros = [1, 2, 2, 3, 4, 4];
+const unicos = [...new Set(numeros)]; // [1, 2, 3, 4]
+-----	var	let	const
+Ámbito	de función	de bloque { }	de bloque { }
+Reasignar	sí	sí	no
+Redeclarar	sí	no	no
+Hoisting	se eleva con valor undefined	se eleva pero queda en la "zona muerta" (error si la usas antes)	igual que let
+
+------Agregar y quitar: push, pop, unshift, shift, splice.
+Buscar: includes, indexOf, find, some, every.
+Copiar parte: slice
+----Destrucutracion Sacar valores de arrays u objetos en variables sueltas.
+const [a, b, ...resto] = [1, 2, 3, 4];     // por posición
+const { nombre, edad = 18 } = usuario;     // por nombre, con valor por defecto
+const { rol: miRol } = usuario;            // renombrar
+const { direccion: { calle } } = usuario;  // anidado
+function presentar({ nombre, edad }) {}    // directo en el parámetro
+[a, b] = [b, a];                           // intercambiar valores
+
+https://claude.ai/share/f0cb286f-ef02-406f-9b44-7941f88cfef3 
