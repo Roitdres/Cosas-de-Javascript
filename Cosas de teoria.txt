@@ -28,5 +28,5 @@ const { rol: miRol } = usuario;            // renombrar
 const { direccion: { calle } } = usuario;  // anidado
 function presentar({ nombre, edad }) {}    // directo en el parámetro
 [a, b] = [b, a];                           // intercambiar valores
-
+----------FETCH se usa como 
 https://claude.ai/share/f0cb286f-ef02-406f-9b44-7941f88cfef3 
