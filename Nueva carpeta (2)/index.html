@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Pokédex</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+    #lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.5rem; margin: 1rem 0; }
+    .card { padding: 0.5rem; border: 1px solid #ccc; border-radius: 8px; background: #fff; cursor: pointer; text-transform: capitalize; }
+    .card:hover { background: #f0f0f0; }
+    #detalle { padding: 1rem; border: 2px solid #d63a30; border-radius: 8px; text-transform: capitalize; }
+    #detalle:empty { display: none; }
+  </style>
+</head>
+<body>
+  <h1>Mini Pokédex</h1>
+
+  <form id="form">
+    <input id="busqueda" placeholder="pikachu, 25…" required>
+    <button>Buscar</button>
+  </form>
+
+  <p id="mensaje"></p>
+  <div id="detalle"></div>
+  <div id="lista"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

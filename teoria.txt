@@ -62,50 +62,5 @@ Typescript Generics - https://www.youtube.com/watch?v=LeQ8nu-AtVg
 Aprende TYPESCRIPT en 15 minutos - https://www.youtube.com/watch?v=9bmd15UgWtM
 
 
-
-
-var estacionamiento = new List<Ticket>();
-            
-            // Pista: Aquí va tu bucle while con el menú de opciones:
-            // 1. Registrar ingreso
-            // 2. Registrar salida
-            // 3. Consultar estado (vehículos dentro, fuera y recaudado por tipo)
-            // 4. Salir (y al salir, llamas a ResumenFinal(estacionamiento))
-        }
-
-        public static void RegistrarIngreso(List<Ticket> estacionamiento)
-        {
-            // Pista 1: Pide la placa, límpiala con .Trim().ToUpper() y verifica que no esté vacía (string.IsNullOrWhiteSpace).
-            // Pista 2: Antes de pedir más datos, revisa si esa placa ya está adentro:
-            //          ¿Hay algún ticket en la lista con esa Placa Y con HoraSalida == null? (.Any(...) o un foreach)
-            // Pista 3: Pide el tipo de vehículo y conviértelo a tu enum TipoVehiculo (puedes usar un switch o Enum.TryParse).
-            // Pista 4: Para leer la fecha "dd/MM/yyyy HH:mm", usa:
-            //          DateTime.TryParseExact(entradaFecha, "dd/MM/yyyy HH:mm", CultureInfo.InvariantCulture, DateTimeStyles.None, out DateTime fechaEntrada)
-            // Pista 5: Crea el new Ticket { ... } y agrégalo con estacionamiento.Add(ticket).
-        }
-
-        public static void RegistrarSalida(List<Ticket> estacionamiento)
-        {
-            // Pista 1: Pide la placa y busca el ticket activo (Placa coincidente && HoraSalida == null) usando .FirstOrDefault().
-            // Pista 2: Si el resultado es null, avisa que ese vehículo no está en el estacionamiento y haz return;
-            // Pista 3: Lee la fecha de salida con DateTime.TryParseExact (igual que en el ingreso).
-            // Pista 4: Valida que fechaSalida >= ticketEncontrado.HoraEntrada. Si es anterior, muestra error y no cobres.
-            // Pista 5: Llama al método que ya hiciste en tu clase: ticketEncontrado.RegistrarSalida(fechaSalida);
-        }
-
-        public static void Consulta(List<Ticket> estacionamiento)
-        {
-            // Pista 1: Vehículos dentro -> filtra los que tienen HoraSalida == null.
-            // Pista 2: Vehículos que ya salieron -> filtra los que tienen HoraSalida != null.
-            // Pista 3: Dinero acumulado por tipo -> agrupa los que ya salieron por Tipo o suma TotalPagado filtrando cada TipoVehiculo por separado.
-        }
-
-        public static void ResumenFinal(List<Ticket> estacionamiento)
-        {
-            // Pista 1: Total de ingresos -> es simplemente estacionamiento.Count.
-            // Pista 2: Total de salidas -> cuenta los que tienen HoraSalida != null.
-            // Pista 3: Vehículos que siguen dentro -> cuenta los que tienen HoraSalida == null.
-            // Pista 4: Recaudación total -> suma la propiedad TotalPagado de todos los tickets.
-            // Pista 5: Permanencia promedio -> ojo aquí: solo calcúlala si hay al menos 1 vehículo que ya salió (para evitar dividir entre cero).
-            //          Resta (t.HoraSalida.Value - t.HoraEntrada).TotalMinutes (o .TotalHours) en los que ya salieron y saca el promedio.
-        }
+https://claude.ai/share/dee5c60c-213b-4c85-a1c1-908da1fe81f4
+https://claude.ai/share/d5818fb3-3efb-4c75-b6fa-0c11c8945d32
