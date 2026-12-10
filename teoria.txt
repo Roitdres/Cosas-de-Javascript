@@ -64,3 +64,22 @@ Aprende TYPESCRIPT en 15 minutos - https://www.youtube.com/watch?v=9bmd15UgWtM
 
 https://claude.ai/share/dee5c60c-213b-4c85-a1c1-908da1fe81f4
 https://claude.ai/share/d5818fb3-3efb-4c75-b6fa-0c11c8945d32
+¿Cuál de las siguientes afirmaciones sobre las promesas en JavaScript es verdadera? 
+*
+Una vez que se ha resuelto o rechazado una promesa, no se puede cambiar su estado.
+Las promesas pueden ser resueltas varias veces, pero solo puede ser rechazada una vez.
+Las promesas siempre se resuelven inmediatamente después de ser creadas.
+Una vez que una promesa se resuelve, no se puede volver a utilizar.
+
+¿Cuál de las siguientes opciones no es una forma válida de agregar un nodo hijo a otro nodo del DOM? 
+*
+parent.append(child);
+parent.appendChild(child);
+parent.addNode(child);
+parent.insertBefore(child, referenceNode);
+¿Cuál de las siguientes opciones no es un método para obtener nodos de un elemento perteneciente al DOM?
+*
+getElementById()
+getElementsByClassName()
+getElementsByName()
+getElementsByParent()
